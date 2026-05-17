@@ -1,0 +1,10 @@
+# Ignore node modules and OS files
+node_modules/
+.DS_Store
+Thumbs.db
+
+# If you use VS Code
+.vscode/
+
+# Log files
+.log
